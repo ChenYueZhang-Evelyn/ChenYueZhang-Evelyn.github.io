@@ -11,7 +11,7 @@ My research interest focuses on graph signal processing, differential privacy, n
 ## Publication/Preprint 
 - Reconstruction Limits for Repeated Differentially Private Aggregates: A Cramér–Rao Perspective on Query Geometry <a href="https://arxiv.org/pdf/2606.19275">[arXiv]</a> \\
 **Chenyue Zhang**, Andrew Campbell, Anna Scaglione, Sean Peisert.\\
-Preliminary version accepted at TPDP 2026; journal version under revision for IEEE Transactions on Signal Processing.
+Preliminary version accepted for presentation at TPDP 2026 (non-archival). Journal version under minor revision at IEEE Transactions on Signal Processing.
 
 - When Do Differentially Private Inputs Protect Graph Shift Operators? <a href="https://arxiv.org/pdf/2609.28899">[arXiv]</a> \\
 Andrew Campbell, **Chenyue Zhang**, Hang Liu, Victor Elvira, Anna Scaglione, Sean Peisert.\\
